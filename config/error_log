@@ -1,0 +1,12 @@
+[13-Feb-2025 11:01:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/softymart/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/softymart/public_html/config/database.php on line 16
+[15-Feb-2025 20:48:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/softymart/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/softymart/public_html/config/database.php on line 16
+[19-Mar-2025 13:14:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/softymart/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/softymart/public_html/config/app.php on line 16
